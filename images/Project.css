@@ -1,0 +1,290 @@
+ * {
+    margin: 0;
+    padding: 0;
+} 
+
+.firstpart{
+    width: 100%;
+}
+
+.banner {
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.95);
+    background:url("./Eduford.webp");
+    position: relative;
+    position: relative;
+}
+
+.img {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    z-index: -1;
+    color: #605b5b;
+}
+
+.navbar {
+    z-index: 0;
+}
+
+.collapse {
+    justify-content: space-around;
+}
+
+.navbar-nav {
+    font-size: 20px;
+    color: white;
+    justify-content: space-around;
+    /* background-color: aquamarine; */
+}
+
+.Heading-text {
+    display: block;
+    /* margin: auto; */
+    width: fit-content;
+    padding: 100px;
+}
+
+.Heading-text>h1 {
+    text-align: center;
+    font-size: 65px;
+    font-weight: bold;
+    color: white;
+}
+
+.Heading-text>p {
+    padding: 20px;
+    text-align: center;
+    font-size: 15px;
+    color: white;
+}
+
+.Heading-text>span {
+    border: 2px solid white;
+    color: white;
+    background-color: #000000;
+    opacity: 0.6;
+    padding: 10px 50px;
+    text-align: center;
+    margin-left: 400px;
+}
+
+.Course {
+    margin-top: 200px;
+}
+
+.Course-heading>h1 {
+    text-align: center;
+    font-size: 45px;
+    font-weight: 600;
+    margin-top: 90px;
+}
+
+.Course-heading>p {
+    text-align: center;
+    margin-left: 60px;
+    margin-right: 60px;
+    color: grey;
+}
+
+.Cards {
+    margin-top: 60px;
+    display: grid;
+    text-align: center;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    /* margin-left: 100px; */
+    margin: 0px 100px;
+}
+
+.Card {
+    padding: 20px 35px;
+    background-color: #fff3f3;
+    border-radius: 10px;
+} 
+
+.Card>h3 { 
+    padding: 20px;
+    line-height: 1.6;
+}
+ 
+.Card>p {
+    line-height: 1.6;
+    color: grey;
+}
+
+.Campus-heading {
+    text-align: center;
+    margin-top: 80px;
+    margin-left: 100px;
+    margin-right: 100px;
+    /* background-color: bisque; */
+}
+
+.Campus-heading>p {
+    /* margin-bottom: 50px; */
+     color: grey;
+}
+
+.Campus-img {
+    margin-left: 100px;
+    margin-right: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.Campus-img>img {
+    width: 25%;
+    margin-right: 40px;
+    border-radius: 10px;
+}
+
+/* .Facilities{
+    background-color: aqua;
+} */
+
+.Facilities {
+    margin-top: 80px;
+    margin-left: 70px;
+    margin-right: 70px;
+}
+
+.Facilities-text {
+    margin-left: 25px;
+    margin-right: 25px;
+    text-align: center;
+    margin-top: 50px;
+
+}
+
+.Facilities-text>p {
+    margin-top: 30px;
+    font-size: 17px;
+    color: gray;
+}
+
+.Facilities-Cards>h2 {
+    font-weight: bold;
+    /* margin-top: 10px;  */
+    margin-left: 0px;
+}
+
+.CardsFacilities {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 35px;
+    align-self: center;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.Facilities-Cards {
+    text-align: left;
+    width: 100%;
+    margin-top: 100px;
+}
+
+.Facilities-Cards>img {
+    width: 100%;
+}
+
+.Facilities-Cards>p {
+    width: 100%;
+    color: grey;
+}
+
+.Facilities-Cards>h2 {
+    font-size: 25px;
+    padding: 10px;
+}
+
+.Facilities-Cards>img {
+    border-radius: 10px;
+    margin-left: 50px;
+}
+
+.Students {
+     /*background-color: aquamarine; */
+    text-align: center;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.Students-Says>h2 {
+    margin-top: 40px;
+    font-size: 40px;
+}
+
+.Students-Says>p {
+    margin-top: 30px;
+    margin: 50px 50px;
+}
+
+.Users{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* gap: 20px; */
+    margin: 0px 70px;
+    background-color: #fff3f3;
+}
+
+.user1>img{
+    border-radius: 50%;
+    width: 50px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.Users {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    margin: 0px 70px;
+}
+
+.user1 {
+    display: flex;
+    padding:  20px 20px 20px 0px;
+    border-radius: 10px;
+    background-color: #fff3f3;
+}
+
+.user1>img {
+    width: 30%;
+    height: 30%;
+    border-radius: 50%;
+}
+
+.flexbox{
+    text-align: left;
+    padding-left: 30px;
+    margin-right: 20px;
+}
+
+.Contact-info{
+    margin-top: 100px;
+}
+
+.contacts{
+    font-size: 100px;
+}
+.Contact-info{
+    width: 100%;
+    position: relative;
+}
+.Contact-info>img{
+    width: 100%;
+    position: absolute;
+    z-index: -1;
+}
+
+.contact-text>h1{
+    font-size: 50px;
+    color: white;
+}
+
+.About{
+    margin-top: 600px;
+} 
+
